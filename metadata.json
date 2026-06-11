@@ -1,0 +1,8 @@
+{
+  "name": "MAS QR - Digital Proposal",
+  "description": "A premium digital business proposal for Darwaza School by MAS TECH, featuring RTL support and modern dark mode design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

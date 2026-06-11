@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --color-slate-950: #ffffff;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-slate-900 selection:bg-blue-600 selection:text-blue-50 font-sans antialiased overflow-x-hidden;
+  }
+}
+
+.glass-card {
+  @apply bg-white border border-slate-100 shadow-[0_20px_50px_-15px_rgba(0,0,0,0.03)] backdrop-blur-sm;
+}
+
+.luxury-border {
+  @apply border border-slate-100/80;
+}
+
+.elite-shadow {
+  @apply shadow-[0_40px_80px_-20px_rgba(0,0,0,0.05)];
+}
+
+.gradient-bg {
+  background: radial-gradient(circle at 10% 20%, #f8fafc 0%, #ffffff 100%);
+}
+
+.live-pulse {
+  @apply relative flex h-2 w-2;
+}
+.live-pulse span:first-child {
+  @apply animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75;
+}
+.live-pulse span:last-child {
+  @apply relative inline-flex rounded-full h-2 w-2 bg-blue-600;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
